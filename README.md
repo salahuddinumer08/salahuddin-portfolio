@@ -1,6 +1,6 @@
 # salahuddin-portfolio
 
-Personal portfolio of Salahuddin Umer, SEO & Organic Growth Specialist.
+Personal portfolio of Salahuddin Umer, SEO & AI Search Specialist.
 Live: https://salahuddinumer08.github.io/salahuddin-portfolio/
 
 Plain static HTML and CSS served by GitHub Pages from the `main` branch root. There's no build step.
