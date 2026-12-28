@@ -1,7 +1,5 @@
 // Small progressive enhancements. The site works fully without this file.
 (function () {
-  var root = document.documentElement;
-
   // Mobile navigation
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
@@ -26,25 +24,6 @@
       }, function () {
         if (status) status.textContent = "Couldn't copy. The address is " + copyBtn.getAttribute("data-copy") + ".";
       });
-    });
-  }
-
-  // Light/dark theme switch (remembers choice where storage is available)
-  var themeBtn = document.querySelector(".theme-toggle");
-  function current() {
-    var set = root.getAttribute("data-theme");
-    if (set) return set;
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  }
-  function label() { if (themeBtn) themeBtn.textContent = current() === "dark" ? "Switch to light theme" : "Switch to dark theme"; }
-  if (themeBtn) {
-    themeBtn.hidden = false;
-    label();
-    themeBtn.addEventListener("click", function () {
-      var next = current() === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("theme", next); } catch (e) {}
-      label();
     });
   }
 })();
